@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "confirmed": true,
+  "tables": {
+    "products": {
+      "read": "public",
+      "create": "server_only",
+      "update": "server_only",
+      "delete": "server_only"
+    },
+    "profiles": {
+      "owner_column": "user_id",
+      "read": "owner",
+      "create": "owner",
+      "update": "owner",
+      "delete": "server_only"
+    },
+    "orders": {
+      "owner_column": "user_id",
+      "read": "owner",
+      "create": "owner",
+      "update": "owner",
+      "delete": "server_only"
+    }
+  },
+  "buckets": {
+    "invoices": {
+      "folder": "user",
+      "read": "owner",
+      "create": "owner",
+      "update": "server_only",
+      "delete": "server_only"
+    }
+  },
+  "functions": {
+    "get_order_total": {
+      "call": "owner",
+      "subject": {
+        "argument": "p_order_id",
+        "table": "orders"
+      }
+    }
+  }
+}
