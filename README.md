@@ -30,3 +30,4 @@ Raccode runs against an isolated copy of this repository in a throwaway sandbox,
 
 <!-- pre-launch gate PR check 1 -->
 <!-- pre-launch gate PR check 2 (builder) -->
+<!-- pre-launch gate PR check 3 (builder active) -->
