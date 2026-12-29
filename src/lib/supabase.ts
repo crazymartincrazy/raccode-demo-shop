@@ -6,3 +6,4 @@ const anonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "local-anon-key";
 export const supabase = createClient(url, anonKey);
 
 // pre-launch gate PR review check
+// pre-launch gate PR review check (free after revoke)
